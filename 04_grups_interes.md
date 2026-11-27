@@ -77,24 +77,26 @@ climatització adequades.
 | Miedos | Que la degradación forestal siga y que no hayan recursos economicos para proteger los bosques y que las medidas de control no sean suficientes |
 | Como pueden participar en la solución | Pueden aportar datos, establecer medidas de proteccion, controlar le gestion forestal y dar soporte a proyectos de conservación i reforestación |
 
-## Perfil: Professorat
+## Perfil: Propietarios forestales y sector madero
 
-| Camp | Descripció |
+| Campo | Descripción |
 |---|---|
-| Descripció del perfil | Docents que passen moltes hores a les aules i en cuiden l'ambient, amb poc poder de decisió sobre l'edifici. |
-| Com els afecta el problema | Cansament, pèrdua de veu, dificultat per gestionar el grup i per mantenir el ritme de la sessió. |
-| Necessitats | Condicions adequades per fer classe i un canal clar per reportar incidències. |
-| Frustracions / pors | Que les queixes no tinguin resposta, haver de suspendre activitats, ser vistos com a responsables d'un problema d'infraestructura. |
-| Expectatives | Que la direcció prioritzi el tema davant l'administració i que hi hagi un protocol d'actuació davant les onades de calor. |
-| Capacitat d'adaptació | Té més marge d'acció (queixes, denúncies a Riscol Laborals) però no de decisió sobre l'edifici. |
+| Descripción del perfil | Personas, empresas i profesionales que son propietarios de terrenos forestales o que desenvuelven actividades relacionadas con la tala, la explotación y el aprovechamiento de la madera |
+| Como les afecta el problema | Participan directamente en la explotación de los recursos forestales y pueden verse afectados por las limitaciones normativas o la escasez de materias primas. |
+| Necesidades | Necesitan mantener un rendimiento estable y disponer de normas claras. |
+| Porque es un grupo importante | Es importante porque sus decisiones influyen directamente en la manera sobre como se explotan los recursos forestales |
+| Expectativas | Que la direcció prioritzi el tema davant l'administració i que hi hagi un protocol d'actuació davant les onades de calor. |
+| Miedos | Que las restricciones sobre la tala puedan reducir sus ingresos, que aumenten los costes de produccion o que la escasez de madera dificulte su actividad |
+| Como pueden participar en la solución | Pueden reducir el consumo innecesario, reutilizando i reciclando productos, además pueden escoger materiales que sean de procedencia sostenible o reciclado. |
 
-## Perfil: Personal de neteja i manteniment
+## Perfil: Ciudadanía y consumidores de Barcelona
 
-| Camp | Descripció |
+| Campo | Descripción |
 |---|---|
-| Descripció del perfil | Persones que treballen a l'edifici, sovint amb horaris de tarda o primera hora, i que gestionen obertures de finestres, ventiladors i reparacions. |
-| Com els afecta el problema | Esforç físic en espais calorosos, més càrrega de feina per incidències i queixes, i exposició a la calor fora de l'horari lectiu. |
-| Necessitats | Mitjans adequats (ventiladors, persianes funcionals), temps per fer les tasques i que se'ls tingui en compte. |
-| Frustracions / pors | Ser els oblidats del mapa d'actors, rebre queixes sobre coses que no depenen d'ells. |
-| Expectatives | Reconeixement, recursos i canals directes amb la direcció. |
-| Capacitat d'adaptació | Pot intentar modificar horaris però dependrà de l'empresa i el centre educatiu |
+| Descripción del perfil | Personas que viven en Barcelona o que consumen productos forestales como por ejemplo el papel, muebles entre otros productos fabricados con madera |
+| Como les afecta el problema | Contribuyen al problma mediante el consumo de productos forestales y sufren las consecuendias ambientales de la degradacion de los bosques, esto afecta también a su salud. |
+| Necesidades | Necesitan recibir información clara sobre el problema y disponer de alternativas de consumo mas sostenible. |
+| Porque es un grupo importante | Es importante porque sus hábitos de consumo influyen en la demanda de productos como el papel y la madera. |
+| Expectativas | Vivir en un entorno saludable, conservar los espacios verdes y tener acceso a productos sostenibles a precios asequibles. |
+| Miedos | Perder espacios naturales, que haya mas contaminación y que los productos sostenibles sean muy caros o difícil de encontrar. |
+| Como pueden participar en la solución |Reduciendo el consumo innecesario, reutilizando y reciclando productos y escoger materiales reciclados o que vengan de fuentes sostenibles. |
