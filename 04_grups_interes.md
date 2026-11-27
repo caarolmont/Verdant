@@ -56,23 +56,26 @@ sovint els 28-30 °C. Això dificulta la concentració i el benestar de les pers
 que hi passen moltes hores, i el centre no disposa de ventilació ni de
 climatització adequades.
 
+
 ## Resum del mapatge
 
-| Grup d'interès | Tipus | Nivell d'afectació | Nivell d'influència |
+| Grupo de interés | Tipo | Nivel de afectación | Nivel de influencia |
 |---|---|---|---|
-| Alumnat | Directe | Alt | Baix |
-| Professorat | Directe | Alt | Mitjà |
+| Administración pública | Indirecta | Alto | Bajo |
+| Propietarios forestales i sectores maderos | Directo | Alto | Alto |
+| Ciudadanía i consumidores de Barcelona | Directo | Alto | Bajo |
 
-## Perfil: Alumnat
+## Perfil: Administración pública
 
-| Camp | Descripció |
+| Campo | Descripción |
 |---|---|
-| Descripció del perfil | Joves de 16 a 25 anys de cicles formatius, amb jornades de 6 h al centre i moltes hores davant d'un ordinador, que genera calor addicional a l'aula. |
-| Com els afecta el problema | Fatiga, mal de cap, dificultat per mantenir l'atenció i baix rendiment a les hores centrals i a l'última franja del dia. |
-| Necessitats | Una temperatura de confort estable, aire renovat i poder aprendre sense malestar físic. |
-| Frustracions / pors | Sentir que ningú no els escolta, suspendre per no poder concentrar-se, haver de sortir de l'aula contínuament. |
-| Expectatives | Mesures ràpides i visibles (ventilació, cortines, horaris adaptats) i ser consultats. |
-| Capacitat d'adaptació | Ventiladors personals, ventalls |
+| Descripción del perfil | Organismos públicos responsables de gestionar los espacios naturales i el arbolado urbano, estabblecer normativas ambientales i controlar que se haga un uso sostenible de los recursos forestales. |
+| Como les afecta el problema | Tienen la responsabilidad de gestionar los bosques i el arbolado en zona urbana, tienen que afrontar las consecuencias de la degradación.  |
+| Necesidades | Necesitan cumplir con la normativa y disponer de datos que les permita hacer un seguimiento del estado de los bosques |
+| Porque es un grupo importante | Porque tienen la capacidad de establecer normas, gestionar los espacios naturales i dar soporte a iniciativas que ayuden a reducir la tala insostenible |
+| Expectativas | Mejorar la conservación de los bosques, cumplir la normativa ambiental, disponer de datos fiables y promover una gestión forestal sostenible |
+| Miedos | Que la degradación forestal siga y que no hayan recursos economicos para proteger los bosques y que las medidas de control no sean suficientes |
+| Como pueden participar en la solución | Pueden aportar datos, establecer medidas de proteccion, controlar le gestion forestal y dar soporte a proyectos de conservación i reforestación |
 
 ## Perfil: Professorat
 
