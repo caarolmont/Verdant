@@ -83,3 +83,21 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 | Grado de ifluencia | Bajo, porque individualmente tienen poca capacidad de decisión sobre la gestión forestal, aunque sus decisiones de consumo pueden influir en la demanda de productos. |
 | Porque es importante tenerlas en cuenta | Porque sus hábitos de consumo pueden contribuir a aumentar o reducir la demanda de productos forestales. |
 | Cómo deberían participar en el proyecto | Reduciendo el consumo innecesario, reutilizando y reciclando papel, y escogiendo productos reciclados o procedentes de bosques gestionados de manera sostenible. |
+
+## Parte 5. Propuesta de dos alianzas
+
+Las dos Alianzas son hipoteticas ya que ningun proyecto de otro grupo tiene relación con el nuestro.
+
+# Alianza 1 entre Administraciones públicas y las entidades ambientales
+
+Se podría establecer una colaboración hipotetica entre el Ayuntamiento de Barcelona, la Generalitat de Catalunya y entidades ambientales como CREAF u otras ONG. Las administraciones podrían aportar datos sobre la situación de los bosques, información sobre las medidas de protección y apoyo institucional. Las entidades ambientales podrían ofrecer conocimientos científicos, estudios sobre la deforestación y propuestas para mejorar la conservación de los espacios naturales.
+
+El objetivo sería mejorar la protección de los bosques y promover una gestión forestal sostenible. El principal beneficio para el proyecto sería disponer de información fiable y asesoramiento especializado. Una posible dificultad sería coordinar a las diferentes organizaciones y conseguir su participación.
+
+# Alianza 2 entre el sector maderero y la industria del papel y del mueble
+
+Se podría establecer una colaboración entre los propietarios forestales, el sector maderero y las empresas de fabricación de papel y muebles. Los propietarios forestales y el sector maderero podrían aportar información sobre la explotación de los bosques y aplicar prácticas de tala sostenible. Las empresas podrían comprometerse a utilizar materiales reciclados o madera procedente de bosques gestionados de manera responsable.
+
+El objetivo sería reducir el impacto ambiental de la producción y fomentar el consumo responsable de productos forestales. El principal beneficio para el proyecto sería promover alternativas más sostenibles y reducir la presión sobre los bosques. Una posible dificultad sería el aumento de los costes de producción y la resistencia de algunas empresas a cambiar sus métodos de trabajo.
+
+
