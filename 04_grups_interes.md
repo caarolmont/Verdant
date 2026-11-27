@@ -44,8 +44,7 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 | Entidades ambientales y de investigación (CREAF, ONG, Global Forest Watch) | Extern | Estudian y denuncian el problema. | Datos, difusión y colaboración. | Mitjà | Mitjana | Aportar datos y sensibilizar. |
 
 ## Parte 3. Mapa de gupos de interes
-<img <<img width="1024" height="573" alt="image" src="https://github.com/user-attachments/assets/cf8a74b6-b46e-4569-acb9-9f4b1a86b352" />
->>
+[Entidades ambientales y de investigación.pdf](https://github.com/user-attachments/files/35504891/Entidades.ambientales.y.de.investigacion.pdf)
 
 
 # Mapatge de stakeholders — Calor a les aules
