@@ -46,7 +46,7 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 ## Parte 3. Mapa de gupos de interes
 <img width="831" height="467" alt="{35ED6216-4CFD-4A44-A053-B76C6469A3AE}" src="https://github.com/user-attachments/assets/0f1e0b6f-42d3-4b84-9301-0d8c9ee57743" />
 
-## Parte 4. Resum del mapatge
+## Parte 4. Selección de grupos mas relevantes
 
 | Grupo de interés | Tipo | Nivel de afectación | Nivel de influencia |
 |---|---|---|---|
