@@ -46,16 +46,7 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 ## Parte 3. Mapa de gupos de interes
 <img width="831" height="467" alt="{35ED6216-4CFD-4A44-A053-B76C6469A3AE}" src="https://github.com/user-attachments/assets/0f1e0b6f-42d3-4b84-9301-0d8c9ee57743" />
 
-# Mapatge de stakeholders — Calor a les aules
-
-## Problema detectat
-Durant els mesos de setembre, octubre, maig i juny, les aules del centre superen
-sovint els 28-30 °C. Això dificulta la concentració i el benestar de les persones
-que hi passen moltes hores, i el centre no disposa de ventilació ni de
-climatització adequades.
-
-
-## Resum del mapatge
+## Parte 4. Resum del mapatge
 
 | Grupo de interés | Tipo | Nivel de afectación | Nivel de influencia |
 |---|---|---|---|
@@ -67,34 +58,28 @@ climatització adequades.
 
 | Campo | Descripción |
 |---|---|
-| Descripción del perfil | Organismos públicos responsables de gestionar los espacios naturales i el arbolado urbano, estabblecer normativas ambientales i controlar que se haga un uso sostenible de los recursos forestales. |
-| Como les afecta el problema | Tienen la responsabilidad de gestionar los bosques i el arbolado en zona urbana, tienen que afrontar las consecuencias de la degradación.  |
-| Necesidades | Necesitan cumplir con la normativa y disponer de datos que les permita hacer un seguimiento del estado de los bosques |
-| Porque es un grupo importante | Porque tienen la capacidad de establecer normas, gestionar los espacios naturales i dar soporte a iniciativas que ayuden a reducir la tala insostenible |
-| Expectativas | Mejorar la conservación de los bosques, cumplir la normativa ambiental, disponer de datos fiables y promover una gestión forestal sostenible |
-| Miedos | Que la degradación forestal siga y que no hayan recursos economicos para proteger los bosques y que las medidas de control no sean suficientes |
-| Como pueden participar en la solución | Pueden aportar datos, establecer medidas de proteccion, controlar le gestion forestal y dar soporte a proyectos de conservación i reforestación |
+| Como les afecta el problema | La degradación de los bosques y la pérdida de biodiversidad les afecta porque son responsables de gestionar y proteger los espacios naturales.  |
+| Necesidades | Necesitan datos fiables, cumplir la normativa medioambiental y disponer de medidas eficaces para proteger los bosques. |
+| Grado de ifluencia |Alto, porque pueden establecer normativas, autorizar actuaciones y destinar recursos a la protección forestal. |
+| Porque es importante tenerlas en cuenta | Porque tienen capacidad de decisión y pueden impulsar medidas para reducir la tala insostenible. |
+| Cómo deberían participar en el proyecto | Facilitando información, proponiendo medidas de protección y apoyando iniciativas de conservación y reforestación. |
 
 ## Perfil: Propietarios forestales y sector madero
 
 | Campo | Descripción |
 |---|---|
-| Descripción del perfil | Personas, empresas i profesionales que son propietarios de terrenos forestales o que desenvuelven actividades relacionadas con la tala, la explotación y el aprovechamiento de la madera |
-| Como les afecta el problema | Participan directamente en la explotación de los recursos forestales y pueden verse afectados por las limitaciones normativas o la escasez de materias primas. |
-| Necesidades | Necesitan mantener un rendimiento estable y disponer de normas claras. |
-| Porque es un grupo importante | Es importante porque sus decisiones influyen directamente en la manera sobre como se explotan los recursos forestales |
-| Expectativas | Que la direcció prioritzi el tema davant l'administració i que hi hagi un protocol d'actuació davant les onades de calor. |
-| Miedos | Que las restricciones sobre la tala puedan reducir sus ingresos, que aumenten los costes de produccion o que la escasez de madera dificulte su actividad |
-| Como pueden participar en la solución | Pueden reducir el consumo innecesario, reutilizando i reciclando productos, además pueden escoger materiales que sean de procedencia sostenible o reciclado. |
+| Como les afecta el problema | Están directamente relacionados con la explotación de los recursos forestales y pueden verse afectados por las restricciones de tala y la escasez de madera.  |
+| Necesidades |Necesitan mantener una actividad económica rentable, disponer de normas claras y poder aprovechar los recursos de manera sostenible. |
+| Grado de ifluencia | Alto, porque sus decisiones sobre la explotación de los bosques influyen directamente en la conservación de los recursos forestales. |
+| Porque es importante tenerlas en cuenta | Porque están directamente implicados en la actividad que puede provocar el problema y pueden contribuir a reducir su impacto. |
+| Cómo deberían participar en el proyecto | Aplicando prácticas de gestión forestal sostenible, respetando las normativas y utilizando certificaciones de madera responsable. |
 
 ## Perfil: Ciudadanía y consumidores de Barcelona
 
 | Campo | Descripción |
 |---|---|
-| Descripción del perfil | Personas que viven en Barcelona o que consumen productos forestales como por ejemplo el papel, muebles entre otros productos fabricados con madera |
-| Como les afecta el problema | Contribuyen al problma mediante el consumo de productos forestales y sufren las consecuendias ambientales de la degradacion de los bosques, esto afecta también a su salud. |
-| Necesidades | Necesitan recibir información clara sobre el problema y disponer de alternativas de consumo mas sostenible. |
-| Porque es un grupo importante | Es importante porque sus hábitos de consumo influyen en la demanda de productos como el papel y la madera. |
-| Expectativas | Vivir en un entorno saludable, conservar los espacios verdes y tener acceso a productos sostenibles a precios asequibles. |
-| Miedos | Perder espacios naturales, que haya mas contaminación y que los productos sostenibles sean muy caros o difícil de encontrar. |
-| Como pueden participar en la solución |Reduciendo el consumo innecesario, reutilizando y reciclando productos y escoger materiales reciclados o que vengan de fuentes sostenibles. |
+| Como les afecta el problema | Contribuyen al problema a través del consumo de papel, muebles y otros productos forestales, y también sufren las consecuencias medioambientales de la degradación de los bosques.  |
+| Necesidades | Necesitan información clara sobre el consumo responsable y alternativas sostenibles que sean accesibles. |
+| Grado de ifluencia | Bajo, porque individualmente tienen poca capacidad de decisión sobre la gestión forestal, aunque sus decisiones de consumo pueden influir en la demanda de productos. |
+| Porque es importante tenerlas en cuenta | Porque sus hábitos de consumo pueden contribuir a aumentar o reducir la demanda de productos forestales. |
+| Cómo deberían participar en el proyecto | Reduciendo el consumo innecesario, reutilizando y reciclando papel, y escogiendo productos reciclados o procedentes de bosques gestionados de manera sostenible. |
