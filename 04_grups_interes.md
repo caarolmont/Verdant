@@ -37,7 +37,7 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 | Comunidades rurales que viven del bosque | Externo | Pierden recursos y espacios naturales. | Protección de su entorno y ser escuchadas. | Alto | Bajo | Aportar conocimiento local del bosque. |
 | Entidades ambientales y de investigación (CREAF, ONG, Global Forest Watch) | Extern | Estudian y denuncian el problema. | Datos, difusión y colaboración. | Medio | Medio | Aportar datos y sensibilizar. |
 
-## Parte 3. Mapa de gupos de interes
+# Parte 3. Mapa de gupos de interes
 <img width="831" height="467" alt="{35ED6216-4CFD-4A44-A053-B76C6469A3AE}" src="https://github.com/user-attachments/assets/0f1e0b6f-42d3-4b84-9301-0d8c9ee57743" />
 
 ## Parte 4. Selección de grupos mas relevantes
@@ -78,17 +78,17 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 | Porque es importante tenerlas en cuenta | Porque sus hábitos de consumo pueden contribuir a aumentar o reducir la demanda de productos forestales. |
 | Cómo deberían participar en el proyecto | Reduciendo el consumo innecesario, reutilizando y reciclando papel, y escogiendo productos reciclados o procedentes de bosques gestionados de manera sostenible. |
 
-## Parte 5. Propuesta de dos alianzas
+# Parte 5. Propuesta de dos alianzas
 
 Las dos Alianzas son hipoteticas ya que ningun proyecto de otro grupo tiene relación con el nuestro.
 
-# Alianza 1 entre Administraciones públicas y las entidades ambientales
+## Alianza 1 entre Administraciones públicas y las entidades ambientales
 
 Se podría establecer una colaboración hipotetica entre el Ayuntamiento de Barcelona, la Generalitat de Catalunya y entidades ambientales como CREAF u otras ONG. Las administraciones podrían aportar datos sobre la situación de los bosques, información sobre las medidas de protección y apoyo institucional. Las entidades ambientales podrían ofrecer conocimientos científicos, estudios sobre la deforestación y propuestas para mejorar la conservación de los espacios naturales.
 
 El objetivo sería mejorar la protección de los bosques y promover una gestión forestal sostenible. El principal beneficio para el proyecto sería disponer de información fiable y asesoramiento especializado. Una posible dificultad sería coordinar a las diferentes organizaciones y conseguir su participación.
 
-# Alianza 2 entre el sector maderero y la industria del papel y del mueble
+## Alianza 2 entre el sector maderero y la industria del papel y del mueble
 
 Se podría establecer una colaboración entre los propietarios forestales, el sector maderero y las empresas de fabricación de papel y muebles. Los propietarios forestales y el sector maderero podrían aportar información sobre la explotación de los bosques y aplicar prácticas de tala sostenible. Las empresas podrían comprometerse a utilizar materiales reciclados o madera procedente de bosques gestionados de manera responsable.
 
