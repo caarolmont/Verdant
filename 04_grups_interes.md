@@ -26,9 +26,9 @@ La clasificación se ha hecho tomando como organización al equipo Verdant, que 
 
 # Parte 2. Analisis
 
-| Grup d'interès | Inter / Extern | Com li afecta el problema? | Què necessita o espera? | Grau d'afectació | Influència | Paper en la solució |
+| Grupo de interés | Interno / Externo | Como le afecta el problema? | Que necesita o espera? | Grado de afectación | Influencia | Papel en la solución |
 |---|---|---|---|---|---|---|
-| Equipo Verdant | Interno | Sufre la pérdida de calidad del aire y debe gestionar el proyecto. | Información fiable y apoyo del profesorado. | Mitjà | Medio | Investigar y diseñar la propuesta. |
+| Equipo Verdant | Interno | Sufre la pérdida de calidad del aire y debe gestionar el proyecto. | Información fiable y apoyo del profesorado. | Medio | Medio | Investigar y diseñar la propuesta. |
 | Institut Provençana | Interno | Afectación indirecta como parte de la ciudadanía. | Que el proyecto cumpla los criterios de evaluación. | Bajo | Medio | Orientar, evaluar y difundir el proyecto. |
 | Ciudadanía y consumidores de Barcelona | Externo | Contribuye con su consumo y sufre la pérdida de arbolado. | Información clara y alternativas sostenibles. | Alto | Bajo | Usar la solución y reducir el consumo. |
 | Administraciones públicas (Ajuntament y Generalitat) | Externo | Deben gestionar el arbolado urbano y los bosques. | Cumplir la normativa y disponer de datos de seguimiento. | Alto | Alto | Establecer normas, aportar datos y apoyar iniciativas. |
