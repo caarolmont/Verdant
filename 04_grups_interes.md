@@ -1,6 +1,8 @@
 # Miembros y tareas
-Carolina Montalvo: Selección y justificación de los tres grupos mas relevantes y propuesta de dos alianzas
-Ghania Qadir: definiciónn y clasificación de los grupos de interés y tabla de analisis
+Carolina Montalvo: Selección y justificación de los tres grupos mas relevantes y propuesta de dos alianzas.
+
+Ghania Qadir: definiciónn y clasificación de los grupos de interés y tabla de analisis.
+
 Adam Ali Shah: Mapa de influencia y afectacion
 
 # Part 1. Grupos de interes i classificación
@@ -92,4 +94,10 @@ Se podría establecer una colaboración entre los propietarios forestales, el se
 
 El objetivo sería reducir el impacto ambiental de la producción y fomentar el consumo responsable de productos forestales. El principal beneficio para el proyecto sería promover alternativas más sostenibles y reducir la presión sobre los bosques. Una posible dificultad sería el aumento de los costes de producción y la resistencia de algunas empresas a cambiar sus métodos de trabajo.
 
-
+# Fuentes
+1. FAO: Información sobre la situación de los bosques en el mundo, deforestación, gestión forestal, sostenibilidad y biodiversidad --> https://www.fao.org/forest-resources-assessment/es
+2. MITECO: Información sobre la deforestación, degradación forestal, biodiversidad y normativa sobre madera legal --> https://www.miteco.gob.es/es/biodiversidad/temas/politica-forestal/madera-legal-productos-libres-defor.html https://www.miteco.gob.es/es/biodiversidad/estadisticas/intro-estadisticas-forestales.html
+3. Generalitat de Catalunya: Datos sobre la gestión forestal en Cataluña, bosques públicos y privados, repoblaciones y certificados forestales --> https://mediambient.gencat.cat/es/dades-documentacio/estadistica/indicadors-i-estadistiques/gestio-forestal/
+4. CREAF: Centro de investigación especializado en ecología, biodiversidad, bosques y cambio climático --> https://www.creaf.cat/ca
+5. Global Forest Watch: Permite consultar mapas y datos sobre pérdida de cobertura forestal en diferentes países. --> https://globalnaturewatch.org/
+6. Naciones Unidas - Objetivos de Desarrollo Sostenibilidad: Información para justificar la relación del proyecto con los ODS 12, 13 y 15 --> https://www.un.org/sustainabledevelopment/es/
